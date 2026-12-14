@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كيفية ترجمة ملفات PDF من الإنجليزية إلى العربية مع الحفاظ على التنسيق وRTL (2026)</title>
+<meta name="description" content="دليل خطوة بخطوة لترجمة أوراق arXiv والكتب والتقارير PDF من الإنجليزية إلى العربية ثنائية اللغة بدون كسر الأعمدة أو الجداول أو المعادلات الرياضية.">
+<meta name="keywords" content="ترجمة PDF إنجليزي عربي, ترجمة ملف PDF بدون تغيير التنسيق, ترجمة أوراق arXiv بالعربي, OCR PDF عربي">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://swelzh.github.io/arabic-ai-translation-hub/pdf-arabic-guide.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="كيفية ترجمة ملفات PDF من الإنجليزية إلى العربية مع الحفاظ على التنسيق وRTL (2026)">
+<meta property="og:description" content="دليل خطوة بخطوة لترجمة أوراق arXiv والكتب والتقارير PDF من الإنجليزية إلى العربية ثنائية اللغة بدون كسر الأعمدة أو الجداول أو المعادلات الرياضية.">
+<meta property="og:url" content="https://swelzh.github.io/arabic-ai-translation-hub/pdf-arabic-guide.html">
+<style>
+:root{--bg:#f8fbff;--card:#fff;--ink:#1f2943;--muted:#4b5c74;--brand:#00a8b5;--brand-soft:#e6f9fa;--border:#dbe6f2}
+*{box-sizing:border-box}
+body{margin:0;font-family:"IBM Plex Sans Arabic","Noto Sans Arabic",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.85;direction:rtl}
+a{color:#007d87;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}
+.nav{max-width:1040px;margin:0 auto;padding:14px 20px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.brand{font-weight:800;font-size:1.08rem;color:var(--ink)}
+.nav-links{display:flex;flex-wrap:wrap;gap:14px;font-size:.92rem;font-weight:600}
+main{max-width:960px;margin:0 auto;padding:32px 20px 64px}
+.hero{background:linear-gradient(180deg,var(--brand-soft),#fff);border:1px solid #bcecef;border-radius:20px;padding:30px 26px;margin-bottom:28px}
+.badge{display:inline-block;background:#fff;border:1px solid #bcecef;color:#0c6b72;padding:4px 12px;border-radius:999px;font-size:.82rem;font-weight:700}
+h1{font-size:1.95rem;line-height:1.35;margin:14px 0 12px}
+h2{font-size:1.38rem;margin:30px 0 12px;border-right:4px solid var(--brand);padding-right:12px}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:20px 0}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px}
+.card h3{margin:0 0 8px;font-size:1.08rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn{display:inline-block;background:var(--brand);color:#fff!important;padding:11px 20px;border-radius:12px;font-weight:700;font-size:.94rem}
+.btn-outline{background:#fff;color:var(--ink)!important;border:1px solid var(--border)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--border);margin:16px 0;font-size:.93rem}
+th,td{padding:12px 14px;border-bottom:1px solid var(--border);text-align:right;vertical-align:top}
+th{background:#f0fbfc;font-weight:700}
+pre{direction:ltr;text-align:left;background:#0f172a;color:#a7f3d0;padding:16px;border-radius:12px;overflow-x:auto;font-size:.85rem;line-height:1.6}
+.note{background:#f1f7fd;border-right:4px solid #64748b;padding:12px 16px;border-radius:10px;font-size:.9rem;color:var(--muted);margin:18px 0}
+details{background:#fff;border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin:10px 0}
+summary{font-weight:700;cursor:pointer}
+footer{border-top:1px solid var(--border);background:#fff;padding:24px 20px;text-align:center;font-size:.88rem;color:var(--muted)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "ترجمة ملفات PDF من الإنجليزية إلى العربية مع الحفاظ الكامل على الجداول والمعادلات وRTL", "description": "دليل خطوة بخطوة لترجمة أوراق arXiv والكتب والتقارير PDF من الإنجليزية إلى العربية ثنائية اللغة بدون كسر الأعمدة أو الجداول أو المعادلات الرياضية.", "inLanguage": "ar", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "author": {"@type": "Person", "name": "Zhihua", "url": "https://github.com/swelzh"}, "mainEntityOfPage": "https://swelzh.github.io/arabic-ai-translation-hub/pdf-arabic-guide.html"}, {"@type": "FAQPage", "inLanguage": "ar", "mainEntity": [{"@type": "Question", "name": "كم صفحة PDF يمكنني ترجمتها مجاناً؟", "acceptedAnswer": {"@type": "Answer", "text": "يمكنك قراءة وترجمة حتى 50 صفحة PDF ثنائية اللغة مجاناً ($0) عبر قارئ المتصفح، بينما توفر باقة Pro وTeam Pro حصة 1,000 صفحة PDF Pro شهرياً (حتى 200 صفحة للملف الواحد)."}}, {"@type": "Question", "name": "هل يعمل المترجم مع ملفات PDF المصوّرة (Scanned PDFs)؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، يدعم محرك PDF Pro تقنية AI Vision OCR لاستخراج النصوص من الصفحات الممسوحة ضوئياً وترجمتها مع الحفاظ على التخطيط وRTL."}}]}]}</script>
+</head>
+<body>
+<header>
+  <nav class="nav" aria-label="التنقل الرئيسي">
+    <a class="brand" href="./index.html">دليل الترجمة العربية بالذكاء الاصطناعي (2026)</a>
+    <div class="nav-links">
+      <a href="./index.html">الرئيسية</a>
+      <a href="./pdf-arabic-guide.html">ترجمة PDF</a>
+      <a href="./saudi-pdpl-enterprise.html">الشركات وPDPL</a>
+      <a href="./smle-medical-arabic.html">الطب وSMLE</a>
+      <a href="./gulf-1688-trade.html">1688 والتجارة</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <span class="badge">دليل PDF الأكاديمي والتقني</span>
+    <h1>ترجمة ملفات PDF من الإنجليزية إلى العربية مع الحفاظ الكامل على الجداول والمعادلات وRTL</h1>
+    <p>إذا كنت تقرأ أبحاثاً جامعية أو عقوداً أو تقارير مالية بصيغة PDF، فإن نسخ النص إلى مترجم عادي يدمّر البنية البصرية للملف. إليك الطريقة الصحيحة في 2026.</p>
+    <div class="cta-row">
+      <a class="btn" href="https://deeptranslate.ai/ar" target="_blank" rel="noopener">جرّب DeepTranslate بالعربية مجاناً</a>
+      <a class="btn btn-outline" href="https://deeptranslate.ai/ar/for-teams" target="_blank" rel="noopener">خطط الفرق وتراخيص الشركات (SAR/AED)</a>
+    </div>
+  </section>
+  <div class="note"><strong>إفصاح شفاف:</strong> هذا الدليل المفتوح مُعدّ ومنشور من قِبل مطوّر <a href="https://deeptranslate.ai/ar" target="_blank" rel="noopener">DeepTranslate (ديب ترانسليت)</a> على GitHub Pages كمرجع تقني وعملي للمستخدمين والشركات والجامعات العربية.</div>
+  
+        <h2>لماذا تتلف معظم أدوات الترجمة ملفات PDF العربية؟</h2>
+        <ul>
+          <li>تحويل النص من اليسار إلى اليمين (LTR) إلى العربية (RTL) يسبب انقلاب الأقواس والأرقام الإنجليزية والمراجع مثل <code>[12]</code>.</li>
+          <li>المستندات الممسوحة ضوئياً (Scanned PDFs) تحتاج إلى محرك <strong>AI Vision OCR</strong> قبل الترجمة.</li>
+          <li>الأوراق الأكاديمية بعمودين ومعادلات LaTeX تحتاج إلى إعادة بناء هندسي (BabelDOC) لإبقاء المعادلات والرسوم سليمة.</li>
+        </ul>
+        <h2>خطوات الترجمة الثنائية (إنجليزي + عربي جنباً إلى جنب)</h2>
+        <ol>
+          <li>افتح <a href="https://deeptranslate.ai/ar/translate-pdf" target="_blank" rel="noopener">استوديو ترجمة PDF في DeepTranslate</a> (مجاناً حتى 50 صفحة في المتصفح).</li>
+          <li>للملفات العلمية على arXiv، يمكنك لصق رابط الورقة مباشرة في <a href="https://deeptranslate.ai/ar/arxiv-translator" target="_blank" rel="noopener">مترجم أوراق arXiv الثنائي</a>.</li>
+          <li>لملفات Word (<code>.docx</code>) وEPUB وMarkdown، يتم فك الضغط وإعادة البناء محلياً 100% في ذاكرة المتصفح دون رفع الملف الأصلي للخادم (<a href="https://deeptranslate.ai/ar/word-translator" target="_blank" rel="noopener">مترجم Word</a>).</li>
+          <li>للمستندات الكبيرة حتى 200 صفحة أو المسح الضوئي، فعّل PDF Pro (1,000 صفحة/شهرياً في Pro وTeam Pro).</li>
+        </ol>
+        
+  <h2>الأسئلة الشائعة (FAQ)</h2>
+  <details><summary>كم صفحة PDF يمكنني ترجمتها مجاناً؟</summary><p>يمكنك قراءة وترجمة حتى 50 صفحة PDF ثنائية اللغة مجاناً ($0) عبر قارئ المتصفح، بينما توفر باقة Pro وTeam Pro حصة 1,000 صفحة PDF Pro شهرياً (حتى 200 صفحة للملف الواحد).</p></details><details><summary>هل يعمل المترجم مع ملفات PDF المصوّرة (Scanned PDFs)؟</summary><p>نعم، يدعم محرك PDF Pro تقنية AI Vision OCR لاستخراج النصوص من الصفحات الممسوحة ضوئياً وترجمتها مع الحفاظ على التخطيط وRTL.</p></details>
+</main>
+<footer>
+  <p>مرجع تقني مفتوح للترجمة العربية الثنائية (RTL) · <a href="https://deeptranslate.ai/ar" target="_blank" rel="noopener">DeepTranslate بالعربية</a> · <a href="https://deeptranslate.ai/ar/for-teams" target="_blank" rel="noopener">تراخيص الشركات والفرق</a> · <a href="https://deeptranslate.ai/ar/security" target="_blank" rel="noopener">الأمن وPDPL</a> · <a href="https://github.com/swelzh/arabic-rtl-llm-translation-benchmark" target="_blank" rel="noopener">معيار RTL المفتوح على GitHub</a></p>
+</footer>
+</body>
+</html>
